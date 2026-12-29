@@ -1,5 +1,6 @@
 
-<img alt="szakdolgozat" src="https://github.com/user-attachments/assets/8363fefc-825f-4a6c-9181-8f56f87406ec" />
+<img alt="szakdolgozat" src="<img width="4096" height="1866" alt="szakdoga-cover" src="https://github.com/user-attachments/assets/3a58d89f-9033-40ab-9178-5868dcfb5a3e" />
+" />
 
 # Szakdolgozat
 
